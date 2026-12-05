@@ -1,6 +1,9 @@
 .positioning-section {
-    padding: 4rem 0;
-    background-color: var(--bg-secondary);
+    padding: 4.5rem 0;
+    background-color: var(--bg-section-alt);
+    background-image:
+        radial-gradient(circle at 85% 20%, rgba(212, 175, 55, 0.14), transparent 48%),
+        radial-gradient(circle at 12% 85%, rgba(232, 198, 106, 0.16), transparent 48%);
 }
 
 .positioning-wrapper {
@@ -28,9 +31,13 @@
 .section-title {
     font-family: var(--font-serif);
     font-size: 2.5rem;
-    color: var(--text-primary);
+    background: var(--heading-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     margin-bottom: 0.5rem;
-    line-height: 1.2;
+    line-height: 1.22;
+    padding-bottom: 0.08em;
 }
 
 .section-desc {
@@ -84,17 +91,21 @@
 }
 
 .stat-card {
-    background-color: var(--bg-primary);
-    padding: 2rem;
-    border: 1px solid var(--border-color);
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    padding: 2.1rem;
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    box-shadow: var(--glass-shadow);
     text-align: center;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .stat-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-    border-color: var(--color-gold-light);
+    transform: translateY(-6px);
+    box-shadow: var(--glass-shadow-hover);
+    border-color: var(--glass-border-hover);
 }
 
 .stat-icon {
@@ -104,11 +115,14 @@
 }
 
 .stat-number {
-    font-size: 2.5rem;
+    font-size: 2.6rem;
     font-weight: 700;
-    color: var(--text-primary);
+    background: var(--gold-text-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     font-family: var(--font-serif);
-    line-height: 1;
+    line-height: 1.1;
     margin-bottom: 0.5rem;
 }
 

@@ -1,11 +1,16 @@
 .header {
     height: var(--header-height);
-    background-color: var(--color-white);
-    border-bottom: 1px solid var(--color-gray-light);
+    background: var(--glass-bg-strong);
+    backdrop-filter: var(--glass-blur-strong);
+    -webkit-backdrop-filter: var(--glass-blur-strong);
+    border-bottom: 1px solid var(--glass-border);
+    box-shadow:
+        0 4px 24px rgba(0, 0, 0, 0.05),
+        inset 0 1px 0 var(--glass-border-light);
     position: sticky;
     top: 0;
     z-index: 1000;
-    transition: background-color 0.3s ease, border-color 0.3s ease;
+    transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .header-container {
@@ -39,7 +44,10 @@
     font-family: var(--font-serif);
     font-size: 1.2rem;
     font-weight: 700;
-    color: var(--color-black);
+    background: var(--heading-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     letter-spacing: 1px;
     text-transform: uppercase;
 }
@@ -62,7 +70,7 @@
     font-size: 0.95rem;
     font-weight: 500;
     text-transform: uppercase;
-    color: var(--color-charcoal);
+    color: var(--text-secondary);
     position: relative;
     letter-spacing: 0.5px;
 }
@@ -99,14 +107,20 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--color-black);
-    filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.1));
-    transition: transform 0.2s ease, color 0.2s ease;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: var(--text-primary);
+    background: var(--glass-bg-subtle);
+    border: 1px solid var(--glass-border);
+    box-shadow: inset 0 1px 0 var(--glass-border-light);
+    transition: transform 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
 .theme-toggle:hover {
     transform: rotate(15deg);
     color: var(--color-gold-primary);
+    border-color: var(--color-gold-primary);
 }
 
 .lang-dropdown {
@@ -117,15 +131,18 @@
     display: flex;
     align-items: center;
     gap: 0.6rem;
-    color: var(--color-black);
+    color: var(--text-primary);
     font-size: 0.85rem;
     font-weight: 500;
-    transition: color 0.2s ease;
+    transition: all 0.2s ease;
     cursor: pointer;
-    padding: 0.35rem 0.6rem;
-    border-radius: 6px;
-    border: 1px solid var(--color-gray-light);
-    background: transparent;
+    padding: 0.38rem 0.72rem;
+    border-radius: 999px;
+    border: 1px solid var(--glass-border);
+    background: var(--glass-bg-subtle);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: inset 0 1px 0 var(--glass-border-light);
 }
 
 .lang-toggle:hover {
@@ -152,15 +169,17 @@
 
 .lang-dropdown-menu {
     position: absolute;
-    top: calc(100% + 6px);
+    top: calc(100% + 8px);
     right: 0;
-    min-width: 180px;
+    min-width: 185px;
     max-height: 320px;
     overflow-y: auto;
-    background: var(--color-white);
-    border: 1px solid var(--color-gray-light);
-    border-radius: 10px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    background: var(--glass-bg-strong);
+    backdrop-filter: var(--glass-blur-strong);
+    -webkit-backdrop-filter: var(--glass-blur-strong);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    box-shadow: var(--glass-shadow);
     z-index: 2000;
     padding: 0.35rem;
     animation: langDropIn 0.2s ease;
@@ -185,10 +204,10 @@
     padding: 0.5rem 0.65rem;
     font-size: 0.85rem;
     font-weight: 500;
-    color: var(--color-charcoal);
+    color: var(--text-secondary);
     background: transparent;
     border: none;
-    border-radius: 6px;
+    border-radius: 8px;
     cursor: pointer;
     transition: background 0.15s ease, color 0.15s ease;
     text-align: left;
@@ -249,7 +268,7 @@
 
 .mobile-menu-btn {
     display: none;
-    color: var(--color-black);
+    color: var(--text-primary);
 }
 
 .nav-menu {
@@ -277,10 +296,13 @@
         width: 80%;
         max-width: 300px;
         height: 100vh;
-        background-color: var(--color-white);
+        background: var(--glass-bg-strong);
+        backdrop-filter: var(--glass-blur-strong);
+        -webkit-backdrop-filter: var(--glass-blur-strong);
+        border-left: 1px solid var(--glass-border);
         flex-direction: column;
         padding: 6rem 2rem 2rem;
-        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+        box-shadow: -8px 0 30px rgba(0, 0, 0, 0.18);
         transition: right 0.3s ease-in-out;
     }
 

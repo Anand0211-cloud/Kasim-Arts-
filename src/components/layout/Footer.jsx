@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { FiInstagram, FiLinkedin, FiFacebook, FiMail, FiPhone, FiMapPin } from 'react-icons/fi';
+import { FiInstagram, FiYoutube, FiMail, FiPhone, FiMapPin } from 'react-icons/fi';
 import { useLanguage } from '../../contexts/LanguageContext';
 import './Footer.css';
 
@@ -18,9 +18,22 @@ const Footer = () => {
                             {t('footer.desc')}
                         </p>
                         <div className="social-links">
-                            <a href="#" aria-label="LinkedIn"><FiLinkedin /></a>
-                            <a href="#" aria-label="Instagram"><FiInstagram /></a>
-                            <a href="#" aria-label="Facebook"><FiFacebook /></a>
+                            <a
+                                href="https://www.instagram.com/kasim_arts/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Instagram"
+                            >
+                                <FiInstagram />
+                            </a>
+                            <a
+                                href="https://youtube.com/@kasimarts1885?si=woasNEgkAZaj2Qvd"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="YouTube"
+                            >
+                                <FiYoutube />
+                            </a>
                         </div>
                     </div>
 
@@ -32,6 +45,7 @@ const Footer = () => {
                             <li><Link to="/about">{t('nav.heritage')}</Link></li>
                             <li><Link to="/collections">{t('nav.collections')}</Link></li>
                             <li><Link to="/manufacturing">{t('nav.manufacturing')}</Link></li>
+                            <li><Link to="/blog">{t('nav.blog')}</Link></li>
                             <li><Link to="/contact">{t('nav.contact')}</Link></li>
                         </ul>
                     </div>

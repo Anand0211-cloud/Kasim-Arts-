@@ -18,7 +18,7 @@ import {
     FaMapLocationDot,
     FaXmark
 } from 'react-icons/fa6';
-import logo from '../assets/Logo.png';
+import logo from '../assets/Logo.webp';
 import './Connect.css';
 
 const PLATFORMS = [

@@ -1,0 +1,188 @@
+.faq-section {
+    padding: 5rem 0;
+    background-color: var(--bg-section-alt);
+    background-image:
+        radial-gradient(circle at 82% 18%, rgba(212, 175, 55, 0.14), transparent 48%),
+        radial-gradient(circle at 14% 82%, rgba(232, 198, 106, 0.14), transparent 48%);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.faq-section-compact {
+    padding: 4rem 0 1rem;
+    background-color: transparent;
+    border: none;
+    margin-top: 2rem;
+}
+
+.faq-header {
+    max-width: 720px;
+    margin: 0 auto 2.25rem;
+}
+
+.faq-eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    color: var(--color-gold-primary);
+    margin-bottom: 0.65rem;
+}
+
+.faq-title {
+    font-family: var(--font-serif);
+    font-size: 2.35rem;
+    background: var(--heading-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.08em;
+}
+
+.faq-subtitle {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.faq-category-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-bottom: 2.25rem;
+}
+
+.faq-cat-pill {
+    padding: 0.45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--glass-border);
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: inset 0 1px 0 var(--glass-border-light);
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.faq-cat-pill:hover {
+    border-color: var(--color-gold-primary);
+    color: var(--color-gold-primary);
+}
+
+.faq-cat-pill.active {
+    background: var(--color-gold-primary);
+    border-color: var(--color-gold-primary);
+    color: #ffffff;
+}
+
+.faq-list {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.faq-item {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.faq-item.open {
+    border-color: var(--glass-border-hover);
+    box-shadow: var(--glass-shadow-hover);
+}
+
+.faq-question-btn {
+    width: 100%;
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    text-align: left;
+    color: var(--text-primary);
+}
+
+.faq-question-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.faq-item-tag {
+    display: inline-block;
+    width: fit-content;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-weight: 600;
+    color: var(--color-gold-primary);
+}
+
+.faq-question-text {
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.faq-chevron {
+    font-size: 1.25rem;
+    color: var(--color-gold-primary);
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+
+.faq-chevron.rotated {
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    padding: 0 1.5rem 1.35rem;
+    border-top: 1px solid var(--border-color);
+    padding-top: 1rem;
+    color: var(--text-secondary);
+    font-size: 0.96rem;
+    line-height: 1.7;
+    white-space: pre-line;
+}
+
+.faq-loading {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 2rem;
+}
+
+@media (max-width: 640px) {
+    .faq-section {
+        padding: 3.5rem 0;
+    }
+
+    .faq-title {
+        font-size: 1.85rem;
+    }
+
+    .faq-question-btn {
+        padding: 1rem 1.15rem;
+    }
+
+    .faq-question-text {
+        font-size: 1.02rem;
+    }
+
+    .faq-answer {
+        padding: 0.85rem 1.15rem 1.15rem;
+    }
+}

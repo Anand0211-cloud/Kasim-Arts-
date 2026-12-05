@@ -1,5 +1,5 @@
 .about-page {
-    background-color: var(--bg-primary);
+    background-color: transparent;
 }
 
 .about-hero {
@@ -15,17 +15,40 @@
 
 .about-img {
     width: 100%;
-    border-radius: 4px;
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
     object-fit: cover;
     height: 400px;
-    /* added fixed height for better consistency with new image */
+}
+
+.tech-card {
+    background: var(--glass-bg) !important;
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px !important;
+    box-shadow: var(--glass-shadow) !important;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--glass-border-hover);
+    box-shadow: var(--glass-shadow-hover) !important;
+}
+
+.tech-card h3 {
+    background: var(--gold-text-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent !important;
 }
 
 /* Timeline */
 .timeline-section {
     padding: 6rem 0;
-    background-color: var(--bg-secondary);
+    background-color: var(--bg-section-alt);
 }
 
 .timeline {
@@ -83,16 +106,33 @@
 }
 
 .timeline-content {
-    padding: 0 2rem;
-    max-width: 350px;
+    padding: 1.35rem 1.65rem;
+    max-width: 360px;
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+    box-shadow: var(--glass-shadow);
+    margin: 0 1.25rem;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateY(-3px);
+    border-color: var(--glass-border-hover);
+    box-shadow: var(--glass-shadow-hover);
 }
 
 .timeline-year {
-    display: block;
+    display: inline-block;
     font-family: var(--font-serif);
     font-size: 1.5rem;
-    color: var(--color-gold-primary);
-    margin-bottom: 0.5rem;
+    background: var(--gold-text-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.45rem;
 }
 
 .timeline-title {
@@ -112,7 +152,7 @@
 /* Philosophy */
 .philosophy-section {
     padding: 6rem 0;
-    background-color: var(--bg-primary);
+    background-color: transparent;
 }
 
 .philosophy-text {
@@ -174,8 +214,7 @@
 /* Process Section */
 .process-section {
     padding: 6rem 0;
-    background-color: var(--bg-primary);
-    /* Ensures separation from the grey timeline section below it */
+    background-color: transparent;
 }
 
 .process-grid {
@@ -223,8 +262,12 @@
 .process-content h3 {
     font-family: var(--font-serif);
     font-size: 2.2rem;
-    color: var(--text-primary);
+    background: var(--heading-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     margin-bottom: 1.5rem;
+    padding-bottom: 0.08em;
 }
 
 .process-content p {

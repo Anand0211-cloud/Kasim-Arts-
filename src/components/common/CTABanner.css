@@ -1,14 +1,17 @@
 .cta-banner {
-    padding: 4rem 0;
-    background-color: var(--color-black);
+    padding: 4.5rem 0;
+    background:
+        radial-gradient(ellipse 60% 70% at 50% 0%, rgba(212, 175, 55, 0.16), transparent 65%),
+        var(--color-black);
     color: var(--color-white);
     position: relative;
     overflow: hidden;
 }
 
 [data-theme='light'] .cta-banner {
-    background-color: var(--color-black);
-    /* Keep dark for contrast/premium feel even in light mode, or use dark gray */
+    background:
+        radial-gradient(ellipse 60% 70% at 50% 0%, rgba(212, 175, 55, 0.16), transparent 65%),
+        var(--color-black);
     color: var(--color-white);
 }
 
@@ -17,6 +20,17 @@
     font-size: 3rem;
     margin-bottom: 1.5rem;
     line-height: 1.2;
+    background: var(--heading-gradient-on-dark);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cta-title .gold-text {
+    background: var(--gold-gradient-on-dark);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
 
 .cta-desc {
@@ -33,7 +47,10 @@
 }
 
 .cta-actions .btn-outline {
-    border-color: var(--color-white);
+    border-color: rgba(255, 255, 255, 0.45);
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     color: var(--color-white);
 }
 

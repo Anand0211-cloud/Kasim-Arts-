@@ -2,11 +2,11 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { getWhatsAppLink } from '../../utils/whatsapp';
-import silkImg from '../../assets/collection-saree-new.jpg';
-import suitImg from '../../assets/collection-suit-new.jpg';
-import lehengaImg from '../../assets/collection-lehenga-new.jpg';
-import dressMaterialImg from '../../assets/collection-dress-material.jpeg';
-import brocadeImg from '../../assets/collection-brocade-new.jpg';
+import silkImg from '../../assets/collection-saree-new.webp';
+import suitImg from '../../assets/collection-suit-new.webp';
+import lehengaImg from '../../assets/collection-lehenga-new.webp';
+import dressMaterialImg from '../../assets/collection-dress-material.webp';
+import brocadeImg from '../../assets/collection-brocade-new.webp';
 import './CollectionsPreview.css';
 
 const collections = [

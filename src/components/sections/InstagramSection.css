@@ -1,0 +1,310 @@
+/* ==========================================================
+   Kasim Arts - Instagram Reels Showcase Section
+   Liquid Glass 3-Reel Continuous Video Grid
+   ========================================================== */
+
+.instagram-section {
+    padding: 4.5rem 0;
+    background-color: transparent;
+    position: relative;
+}
+
+.insta-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.insta-header-text {
+    max-width: 640px;
+}
+
+.insta-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2.2px;
+    color: var(--color-gold-primary);
+    margin-bottom: 0.6rem;
+}
+
+.insta-subtitle {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-top: 0.35rem;
+}
+
+.insta-follow-btn {
+    border-radius: 10px;
+    padding: 0.85rem 1.45rem;
+    white-space: nowrap;
+}
+
+.insta-ext-icon {
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+/* 3-Column Reels Grid */
+.insta-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.75rem;
+    align-items: stretch;
+}
+
+.insta-card {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    box-shadow: var(--glass-shadow);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.3s ease,
+        box-shadow 0.32s ease;
+}
+
+.insta-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--glass-border-hover);
+    box-shadow: var(--glass-shadow-hover);
+}
+
+.insta-reel-card {
+    padding: 0.7rem 0.7rem 0;
+}
+
+/* Vertical Continuous Video Stage */
+.insta-video-stage {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 9 / 15;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #0d0c0a;
+    border: 1px solid var(--border-color);
+}
+
+.insta-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.insta-reel-card:hover .insta-video {
+    transform: scale(1.03);
+}
+
+.insta-stage-link {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.insta-top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0.9rem 3.4rem 0.9rem 0.9rem;
+    background: linear-gradient(180deg, rgba(10, 10, 10, 0.52) 0%, rgba(10, 10, 10, 0) 100%);
+}
+
+.insta-handle-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.36rem 0.78rem;
+    border-radius: 999px;
+    background: rgba(12, 11, 9, 0.56);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(243, 229, 171, 0.32);
+    color: #fffdf7;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.insta-handle-pill svg {
+    color: var(--color-gold-light);
+    font-size: 0.85rem;
+}
+
+.insta-bottom-scrim {
+    padding: 2.6rem 1rem 1rem;
+    background: linear-gradient(
+        180deg,
+        rgba(10, 10, 10, 0) 0%,
+        rgba(10, 10, 10, 0.52) 48%,
+        rgba(10, 10, 10, 0.86) 100%
+    );
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.42rem;
+}
+
+.insta-reel-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    background: rgba(212, 175, 55, 0.24);
+    border: 1px solid rgba(243, 229, 171, 0.45);
+    color: var(--color-gold-light);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.insta-video-caption {
+    margin: 0;
+    color: rgba(255, 252, 245, 0.92);
+    font-size: 0.84rem;
+    line-height: 1.45;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+}
+
+/* Top-right Mute / Unmute Button (sibling to link for valid HTML) */
+.insta-mute-btn {
+    position: absolute;
+    top: 0.82rem;
+    right: 0.82rem;
+    z-index: 3;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(12, 11, 9, 0.58);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.insta-mute-btn:hover {
+    transform: scale(1.06);
+    background: rgba(12, 11, 9, 0.78);
+    border-color: rgba(243, 229, 171, 0.7);
+}
+
+.insta-mute-btn.is-unmuted {
+    background: linear-gradient(135deg, rgba(243, 229, 171, 0.92) 0%, rgba(212, 175, 55, 0.95) 100%);
+    color: #0d0c0a;
+    border-color: rgba(255, 255, 255, 0.75);
+    box-shadow: 0 4px 14px rgba(212, 175, 55, 0.35);
+}
+
+/* Liquid Glass Card Footer */
+.insta-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.95rem 0.45rem 0.95rem;
+}
+
+.insta-card-title {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 1.04rem;
+    font-weight: 600;
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    background: var(--heading-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.insta-open-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.42rem;
+    padding: 0.42rem 0.8rem;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    color: var(--color-gold-dark);
+    background: rgba(212, 175, 55, 0.12);
+    border: 1px solid rgba(212, 175, 55, 0.34);
+    flex-shrink: 0;
+    transition: background 0.22s ease, border-color 0.22s ease, color 0.22s ease, transform 0.22s ease;
+}
+
+[data-theme='dark'] .insta-open-link {
+    color: var(--color-gold-light);
+    background: rgba(212, 175, 55, 0.14);
+    border-color: rgba(243, 229, 171, 0.3);
+}
+
+.insta-open-link:hover {
+    background: var(--color-gold-primary);
+    border-color: var(--color-gold-primary);
+    color: #0a0a0a;
+    transform: translateY(-1px);
+}
+
+.insta-link-arrow {
+    font-size: 0.74rem;
+    opacity: 0.85;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .insta-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 680px) {
+    .instagram-section {
+        padding: 3.25rem 0;
+    }
+
+    .insta-header {
+        align-items: flex-start;
+    }
+
+    .insta-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .insta-video-stage {
+        aspect-ratio: 9 / 14;
+    }
+}

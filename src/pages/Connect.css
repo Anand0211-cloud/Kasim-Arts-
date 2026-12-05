@@ -6,7 +6,7 @@
 .connect-page {
     position: relative;
     min-height: calc(100vh - var(--header-height, 65px));
-    background-color: var(--bg-primary);
+    background-color: transparent;
     color: var(--text-primary);
     padding: 3rem 1rem 5rem;
     overflow-x: hidden;
@@ -76,7 +76,10 @@
     font-family: var(--font-serif);
     font-size: 2rem;
     font-weight: 700;
-    color: var(--text-primary);
+    background: var(--heading-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     letter-spacing: 2px;
     text-transform: uppercase;
 }
@@ -130,22 +133,24 @@
 
 .connect-card {
     position: relative;
-    background-color: var(--bg-secondary);
-    border: 1px solid var(--border-color);
-    border-radius: 16px;
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    border-radius: 18px;
     padding: 2rem 1.75rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    box-shadow: var(--glass-shadow);
     transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
     overflow: hidden;
 }
 
 .connect-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 14px 32px rgba(212, 175, 55, 0.12);
-    border-color: rgba(212, 175, 55, 0.5);
+    box-shadow: var(--glass-shadow-hover);
+    border-color: var(--glass-border-hover);
 }
 
 /* Featured / Google Card Accent */
@@ -177,8 +182,8 @@
     font-size: 0.75rem;
 }
 
-/* Card Header */
-.card-header {
+/* Card Header (scoped to connect-card to prevent collisions) */
+.connect-card .card-header {
     display: flex;
     align-items: center;
     gap: 1rem;
@@ -512,11 +517,13 @@
    Digital Business Card Section
    ========================================================== */
 .digital-card-section {
-    background: var(--bg-secondary);
-    border: 1px solid var(--border-color);
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
     border-radius: 18px;
     padding: 2.25rem 2rem;
-    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.04);
+    box-shadow: var(--glass-shadow);
 }
 
 .digital-card-header {

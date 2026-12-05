@@ -3,7 +3,7 @@ import { Link, NavLink } from 'react-router-dom';
 import { FiSun, FiMoon, FiMenu, FiX, FiGlobe, FiChevronDown } from 'react-icons/fi';
 import { useTheme } from '../../contexts/ThemeContext';
 import { useLanguage, LANGUAGES } from '../../contexts/LanguageContext';
-import logo from '../../assets/Logo.png';
+import logo from '../../assets/Logo.webp';
 import './Header.css';
 
 const Header = () => {
@@ -58,6 +58,7 @@ const Header = () => {
                         <li><NavLink to="/about" onClick={closeMenu} className={({ isActive }) => isActive ? 'active' : ''}>{t('nav.heritage')}</NavLink></li>
                         <li><NavLink to="/collections" onClick={closeMenu} className={({ isActive }) => isActive ? 'active' : ''}>{t('nav.collections')}</NavLink></li>
                         <li><NavLink to="/manufacturing" onClick={closeMenu} className={({ isActive }) => isActive ? 'active' : ''}>{t('nav.manufacturing')}</NavLink></li>
+                        <li><NavLink to="/blog" onClick={closeMenu} className={({ isActive }) => isActive ? 'active' : ''}>{t('nav.blog')}</NavLink></li>
                         <li><NavLink to="/contact" onClick={closeMenu} className={({ isActive }) => isActive ? 'active' : ''}>{t('nav.contact')}</NavLink></li>
                     </ul>
 

@@ -5,6 +5,7 @@ export const translations = {
             heritage: "Heritage",
             collections: "Collections",
             manufacturing: "Manufacturing",
+            blog: "Blog",
             contact: "Contact",
             b2bInquiry: "B2B Inquiry"
         },

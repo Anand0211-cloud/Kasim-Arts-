@@ -7,18 +7,73 @@
   /* Neutral Colors */
   --color-black: #0A0A0A;
   --color-charcoal: #1E1E1E;
-  --color-gray-medium: #888888;
-  --color-gray-light: #E5E5E5;
+  --color-gray-medium: #6F6A61;
+  --color-gray-light: #E2DACB;
   --color-ivory: #FDFBF7;
   --color-white: #FFFFFF;
 
-  /* Theme: Light (Default) */
-  --bg-primary: var(--color-ivory);
-  --bg-secondary: var(--color-white);
+  /* Theme: Light (Warm Silk Ivory & Champagne Parchment — Gives True Depth Behind Glass) */
+  --bg-primary: #F5F0E6;
+  --bg-secondary: #ECE4D4;
+  --bg-section-alt: rgba(229, 218, 198, 0.48);
+  --bg-card: #EFE8D9;
   --text-primary: var(--color-black);
   --text-secondary: var(--color-charcoal);
   --text-muted: var(--color-gray-medium);
-  --border-color: var(--color-gray-light);
+  --border-color: rgba(170, 140, 44, 0.22);
+
+  /* Brand-Matched Heading & Gold Text Gradients (Light) */
+  --heading-gradient: linear-gradient(135deg, #0D0C0A 0%, #2C2418 52%, #9A7B22 84%, #C9A227 100%);
+  --gold-text-gradient: linear-gradient(135deg, #8F6F16 0%, #C59B27 42%, #E2BE53 68%, #9A7B22 100%);
+  --heading-gradient-on-dark: linear-gradient(135deg, #FFFFFF 0%, #FDFBF7 52%, #F3E5AB 85%, #D4AF37 100%);
+  --gold-gradient-on-dark: linear-gradient(135deg, #FFF5CC 0%, #F3E5AB 38%, #D4AF37 76%, #B89328 100%);
+
+  /* Liquid Glass System (Light — True Frosted Crystal with Specular Rim & Gold Edge) */
+  --glass-bg: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.76) 0%,
+    rgba(255, 253, 249, 0.46) 58%,
+    rgba(243, 229, 171, 0.2) 100%
+  );
+  --glass-bg-subtle: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.68) 0%,
+    rgba(255, 253, 249, 0.38) 100%
+  );
+  --glass-bg-strong: rgba(252, 249, 242, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.88);
+  --glass-border-light: rgba(255, 255, 255, 0.96);
+  --glass-border-hover: rgba(212, 175, 55, 0.68);
+  --glass-blur: blur(22px) saturate(190%);
+  --glass-blur-strong: blur(26px) saturate(200%);
+  --glass-shadow:
+    0 12px 32px rgba(48, 36, 12, 0.09),
+    0 2px 6px rgba(48, 36, 12, 0.05),
+    0 0 0 1px rgba(170, 140, 44, 0.2),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.98),
+    inset 0 -1px 0 rgba(170, 140, 44, 0.16);
+  --glass-shadow-hover:
+    0 20px 44px rgba(130, 102, 24, 0.17),
+    0 4px 12px rgba(48, 36, 12, 0.07),
+    0 0 0 1px rgba(212, 175, 55, 0.45),
+    inset 0 1.5px 0 rgba(255, 255, 255, 1),
+    inset 0 -1px 0 rgba(212, 175, 55, 0.24);
+
+  /* Liquid Glass on Always-Dark Surfaces (Hero, Visit, CTA, Footer) */
+  --glass-dark-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.03) 60%, rgba(212, 175, 55, 0.06) 100%);
+  --glass-dark-border: rgba(243, 229, 171, 0.24);
+  --glass-dark-border-hover: rgba(212, 175, 55, 0.6);
+  --glass-dark-shadow:
+    0 18px 44px rgba(0, 0, 0, 0.46),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(212, 175, 55, 0.14);
+
+  /* Rich Silk-Gold Ambient Orbs Behind Light Mode Glass */
+  --ambient-bg-light:
+    radial-gradient(ellipse 52% 40% at 10% 12%, rgba(212, 175, 55, 0.2), transparent 62%),
+    radial-gradient(ellipse 48% 38% at 90% 24%, rgba(232, 198, 106, 0.22), transparent 62%),
+    radial-gradient(ellipse 50% 42% at 50% 78%, rgba(212, 175, 55, 0.14), transparent 65%),
+    radial-gradient(ellipse 40% 35% at 18% 88%, rgba(196, 162, 76, 0.16), transparent 60%);
 
   /* Layout */
   --container-max-width: 1440px;
@@ -26,13 +81,42 @@
 }
 
 [data-theme='dark'] {
-  /* Theme: Dark */
+  /* Theme: Dark (Preserved Exactly) */
   --bg-primary: var(--color-black);
   --bg-secondary: var(--color-charcoal);
+  --bg-section-alt: rgba(28, 27, 25, 0.58);
+  --bg-card: #161614;
   --text-primary: var(--color-ivory);
   --text-secondary: var(--color-gray-light);
-  --text-muted: var(--color-gray-medium);
+  --text-muted: #888888;
   --border-color: #333333;
+
+  /* Brand-Matched Heading & Gold Text Gradients (Dark) */
+  --heading-gradient: linear-gradient(135deg, #FFFFFF 0%, #FDFBF7 46%, #F3E5AB 78%, #D4AF37 100%);
+  --gold-text-gradient: linear-gradient(135deg, #FFF5CC 0%, #F3E5AB 38%, #D4AF37 74%, #B89328 100%);
+
+  /* Liquid Glass System (Dark — Obsidian & Warm Gold Specular Refraction) */
+  --glass-bg: linear-gradient(135deg, rgba(36, 34, 30, 0.68) 0%, rgba(18, 17, 15, 0.54) 100%);
+  --glass-bg-subtle: linear-gradient(135deg, rgba(32, 30, 26, 0.54) 0%, rgba(14, 14, 13, 0.42) 100%);
+  --glass-bg-strong: rgba(14, 14, 13, 0.76);
+  --glass-border: rgba(212, 175, 55, 0.22);
+  --glass-border-light: rgba(255, 255, 255, 0.14);
+  --glass-border-hover: rgba(243, 229, 171, 0.48);
+  --glass-blur: blur(18px) saturate(175%);
+  --glass-blur-strong: blur(24px) saturate(190%);
+  --glass-shadow:
+    0 12px 36px rgba(0, 0, 0, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    inset 0 -1px 0 rgba(212, 175, 55, 0.1);
+  --glass-shadow-hover:
+    0 20px 46px rgba(0, 0, 0, 0.55),
+    0 0 24px rgba(212, 175, 55, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    inset 0 -1px 0 rgba(212, 175, 55, 0.18);
+
+  --ambient-bg-light:
+    radial-gradient(ellipse 65% 45% at 15% 10%, rgba(212, 175, 55, 0.08), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 88% 35%, rgba(170, 140, 44, 0.06), transparent 65%);
 }
 
 /* Typography Variables */

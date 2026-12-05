@@ -1,13 +1,13 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { getWhatsAppLink } from '../utils/whatsapp';
-import silkImg from '../assets/collection-silk-final.jpg';
-import chiffonImg from '../assets/collection-chiffon-new.jpg';
-import linenImg from '../assets/collection-linen-new.jpg';
-import organzaImg from '../assets/collection-organza.jpg';
-import tusserImg from '../assets/Tusser.jpg';
-import spunImg from '../assets/Spun.jpg';
-import cottonImg from '../assets/Cotton.jpg';
+import silkImg from '../assets/collection-silk-final.webp';
+import chiffonImg from '../assets/collection-chiffon-new.webp';
+import linenImg from '../assets/collection-linen-new.webp';
+import organzaImg from '../assets/collection-organza.webp';
+import tusserImg from '../assets/Tusser.webp';
+import spunImg from '../assets/Spun.webp';
+import cottonImg from '../assets/Cotton.webp';
 import './Collections.css';
 
 // Mock Data

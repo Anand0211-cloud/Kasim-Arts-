@@ -1,6 +1,6 @@
 .collections-page {
     padding: 4rem 0 6rem;
-    background-color: var(--bg-primary);
+    background-color: transparent;
     min-height: 100vh;
 }
 
@@ -32,21 +32,25 @@
 }
 
 .filter-btn {
-    padding: 0.5rem 1.5rem;
-    border: 1px solid var(--border-color);
-    background-color: var(--bg-secondary);
+    padding: 0.55rem 1.5rem;
+    border: 1px solid var(--glass-border);
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: inset 0 1px 0 var(--glass-border-light);
     color: var(--text-secondary);
     border-radius: 30px;
     font-size: 0.9rem;
-    transition: all 0.2s ease;
+    transition: all 0.25s ease;
     cursor: pointer;
 }
 
 .filter-btn:hover,
 .filter-btn.active {
-    background-color: var(--color-gold-primary);
+    background: linear-gradient(135deg, #DFBE4F, #D4AF37, #AA8C2C);
     color: var(--color-white);
     border-color: var(--color-gold-primary);
+    box-shadow: 0 6px 18px rgba(212, 175, 55, 0.28);
 }
 
 /* Grid */
@@ -58,14 +62,20 @@
 }
 
 .product-card {
-    background-color: var(--bg-secondary);
-    border: 1px solid var(--border-color);
-    transition: transform 0.3s ease;
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--glass-shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .product-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    transform: translateY(-6px);
+    border-color: var(--glass-border-hover);
+    box-shadow: var(--glass-shadow-hover);
 }
 
 .product-image {
@@ -81,7 +91,9 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0, 0, 0, 0.4);
+    background: rgba(10, 10, 10, 0.42);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -117,7 +129,10 @@
 .product-name {
     font-family: var(--font-serif);
     font-size: 1.4rem;
-    color: var(--text-primary);
+    background: var(--heading-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     margin: 0.5rem 0 0.8rem;
 }
 
@@ -154,9 +169,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid var(--border-color);
+    border: 1px solid var(--glass-border);
+    border-radius: 8px;
     color: var(--text-primary);
-    background-color: var(--bg-secondary);
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     transition: all 0.2s ease;
 }
 

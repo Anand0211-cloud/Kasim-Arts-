@@ -1,13 +1,41 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { FiSettings, FiPackage, FiShield, FiTruck } from 'react-icons/fi';
 import { useLanguage } from '../contexts/LanguageContext';
 import './Manufacturing.css';
 
 const Manufacturing = () => {
     const { t } = useLanguage();
+    const pageRef = useRef(null);
 
     useEffect(() => {
         window.scrollTo(0, 0);
+    }, []);
+
+    // Lightweight one-time scroll reveal for capability cards and manufacturing journey steps
+    useEffect(() => {
+        const container = pageRef.current;
+        if (!container) return;
+
+        const targets = container.querySelectorAll('.reveal-card');
+        if (!('IntersectionObserver' in window)) {
+            targets.forEach((el) => el.classList.add('in-view'));
+            return;
+        }
+
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('in-view');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.15, rootMargin: '0px 0px -40px 0px' }
+        );
+
+        targets.forEach((el) => observer.observe(el));
+        return () => observer.disconnect();
     }, []);
 
     const capabilities = [
@@ -18,7 +46,7 @@ const Manufacturing = () => {
     ];
 
     return (
-        <div className="manufacturing-page">
+        <div className="manufacturing-page" ref={pageRef}>
             <div className="container">
                 <div className="page-header text-center">
                     <h5 className="page-subtitle">{t('manufacturing.subtitle')}</h5>
@@ -30,7 +58,11 @@ const Manufacturing = () => {
 
                 <div className="capabilities-grid">
                     {capabilities.map((item, index) => (
-                        <div key={index} className="capability-card">
+                        <div
+                            key={index}
+                            className="capability-card reveal-card"
+                            style={{ '--reveal-delay': `${index * 70}ms` }}
+                        >
                             <div className="cap-icon-wrapper">
                                 {item.icon}
                             </div>
@@ -41,7 +73,7 @@ const Manufacturing = () => {
                 </div>
 
                 {/* Stats Section */}
-                <div className="stats-section">
+                <div className="stats-section reveal-card">
                     <div className="stat-item">
                         <span className="stat-number">{t('manufacturing.stats.legacyValue')}</span>
                         <span className="stat-label">{t('manufacturing.stats.legacy')}</span>
@@ -57,7 +89,7 @@ const Manufacturing = () => {
                 </div>
 
                 {/* Quote Banner */}
-                <div className="quote-banner">
+                <div className="quote-banner reveal-card">
                     <blockquote>{t('manufacturing.quote.text')}</blockquote>
                     <cite>{t('manufacturing.quote.cite')}</cite>
                 </div>
@@ -69,7 +101,7 @@ const Manufacturing = () => {
 
                     <div className="process-timeline">
                         {/* Step 1 */}
-                        <div className="process-node">
+                        <div className="process-node reveal-card" style={{ '--reveal-delay': '40ms' }}>
                             <div className="process-number">01</div>
                             <div className="process-content">
                                 <h3>{t('manufacturing.journey.step1.title')}</h3>
@@ -82,7 +114,7 @@ const Manufacturing = () => {
                         </div>
 
                         {/* Step 2 */}
-                        <div className="process-node">
+                        <div className="process-node reveal-card" style={{ '--reveal-delay': '80ms' }}>
                             <div className="process-number">02</div>
                             <div className="process-content">
                                 <h3>{t('manufacturing.journey.step2.title')}</h3>
@@ -95,7 +127,7 @@ const Manufacturing = () => {
                         </div>
 
                         {/* Step 3 */}
-                        <div className="process-node">
+                        <div className="process-node reveal-card" style={{ '--reveal-delay': '120ms' }}>
                             <div className="process-number">03</div>
                             <div className="process-content">
                                 <h3>{t('manufacturing.journey.step3.title')}</h3>
@@ -108,7 +140,7 @@ const Manufacturing = () => {
                         </div>
 
                         {/* Step 4 */}
-                        <div className="process-node">
+                        <div className="process-node reveal-card" style={{ '--reveal-delay': '160ms' }}>
                             <div className="process-number">04</div>
                             <div className="process-content">
                                 <h3>{t('manufacturing.journey.step4.title')}</h3>
@@ -121,7 +153,7 @@ const Manufacturing = () => {
                         </div>
 
                         {/* Step 5 */}
-                        <div className="process-node">
+                        <div className="process-node reveal-card" style={{ '--reveal-delay': '200ms' }}>
                             <div className="process-number">05</div>
                             <div className="process-content">
                                 <h3>{t('manufacturing.journey.step5.title')}</h3>

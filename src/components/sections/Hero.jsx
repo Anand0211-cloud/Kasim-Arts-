@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../../contexts/LanguageContext';
-import heroBg from '../../assets/Banner n.png';
+import heroBg from '../../assets/Banner n.webp';
 import './Hero.css';
 
 const Hero = () => {
